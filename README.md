@@ -1,5 +1,7 @@
 # Accessible Volume
 
+![](https://komarev.com/ghpvc/?username=Ablation-Tool&color=grey)
+
 **A reproducible way to measure how many realistic alternatives a model has before it selects its next token.**
 
 Accessible Volume is a **research measurement**, not a new language model or an application you must install. This repository contains the equation, papers, experiment scripts, complete saved probability distributions, and independent verification tools.
