@@ -283,3 +283,10 @@ Model weights are not redistributed. Saved probability vectors support verificat
 Released under the [MIT License](./LICENSE).
 
 **Navigate:** [Documentation](./docs/README.md) · [Research](./docs/RESEARCH.md) · [Evidence](./evidence/README.md) · [Algorithms](./docs/ALGORITHMS.md) · [Reproduction](./docs/REPRODUCTION.md) · [Zoe-Autonomy](https://github.com/Ablation-Tool/Zoe-Autonomy)
+
+## 3-Page Visual Papers by Discipline
+
+* **Mathematics:** [A 65% Winner Has 4.26x Higher Shannon Entropy Than a Three-Way Tie](https://github.com/Nicholas-Michael-Kloster/research-papers/blob/main/papers/22-shannon-entropy-mathematics-edition.pdf)
+* **Artificial Intelligence:** [Why LLMs Panic When They Know the Answer: The 150,000-Token Shannon Entropy Bug](https://github.com/Nicholas-Michael-Kloster/research-papers/blob/main/papers/23-shannon-entropy-ai-edition.pdf)
+* **Empirical Science:** [Compression Entropy Is Not Measurement Certainty: Phase Transitions and Tail Noise](https://github.com/Nicholas-Michael-Kloster/research-papers/blob/main/papers/24-shannon-entropy-science-edition.pdf)
+* **Technology & Systems:** [79% Fewer Cloud AI Calls With Zero `log()` Instructions: Sub-Millisecond Local Routing](https://github.com/Nicholas-Michael-Kloster/research-papers/blob/main/papers/25-shannon-entropy-technology-edition.pdf)
