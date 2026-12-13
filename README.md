@@ -1,3 +1,5 @@
+> **Consolidated Repository Notice:** `next-token-predictability` is now maintained inside [**zoe-metacog-gate**](https://github.com/Nicholas-Michael-Kloster/zoe-metacog-gate).
+
 # Accessible Volume
 
 ![](https://komarev.com/ghpvc/?username=Ablation-Tool&color=grey)
